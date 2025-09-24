@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-read --watch main.ts",
+    "compile": "deno compile --allow-read main.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "figlet": "npm:figlet@^1.9.3"
+  }
+}

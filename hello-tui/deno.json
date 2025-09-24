@@ -1,0 +1,13 @@
+{
+  "tasks": {
+    "dev": "deno run -A --watch main.ts"
+  },
+  "imports": {
+    "crayon": "https://deno.land/x/crayon@3.3.3/mod.ts",
+    "figlet": "npm:figlet@^1.9.3",
+    "tui": "https://deno.land/x/tui@2.1.11/mod.ts",
+    "tui/components": "https://deno.land/x/tui@2.1.11/src/components/mod.ts",
+    "tui/layout": "https://deno.land/x/tui@2.1.11/src/layout/mod.ts",
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}
